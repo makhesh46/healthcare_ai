@@ -1,0 +1,92 @@
+.appt-card {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.appt-card:hover {
+    border-color: rgba(99, 102, 241, 0.3);
+}
+
+.appt-card-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.appt-patient-icon {
+    font-size: 1.4rem;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(139, 92, 246, 0.1));
+    border-radius: 14px;
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.appt-patient-name {
+    font-size: 1rem;
+    font-weight: 800;
+    flex: 1;
+    letter-spacing: -0.2px;
+}
+
+.appt-age {
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.appt-status {
+    margin-left: auto;
+}
+
+.appt-divider {
+    height: 1px;
+    background: var(--border);
+}
+
+.appt-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.appt-detail-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.detail-icon {
+    font-size: 1rem;
+    margin-top: 2px;
+}
+
+.detail-label {
+    display: block;
+    font-size: 0.68rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.detail-value {
+    display: block;
+    font-size: 0.86rem;
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.cancel-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 10px !important;
+    font-size: 0.82rem !important;
+}
